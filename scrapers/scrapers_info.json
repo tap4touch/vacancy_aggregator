@@ -1,0 +1,11 @@
+{
+  "geoapify_usage_date": "2025-09-25",
+  "geoapify_usage_hh": 0,
+  "geoapify_soft_cap_hh": 2000,
+  "geoapify_usage_sj": 0,
+  "geoapify_soft_cap_sj": 950,
+  "geoapify_usage_user": 4,
+  "geoapify_soft_cap_user": 50,
+  "hh_last_run": "2025-09-24T03:29:50+03:00",
+  "sj_last_run": "2025-09-24T03:40:02+03:00"
+}

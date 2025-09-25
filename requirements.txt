@@ -1,0 +1,4 @@
+aiogram
+psycopg
+rapidfuzz
+python-dotenv
